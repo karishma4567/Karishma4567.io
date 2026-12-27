@@ -1,1 +1,313 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karishma Patidar | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f7ff;
+    color: #24243e;
+}
+
+header {
+    background: #211b46;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffbd69;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffbd69;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: linear-gradient(120deg, #e8e4ff, #ffe5f0);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #7545d5;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.tag {
+    color: #7545d5;
+    font-weight: bold;
+}
+
+.profile {
+    width: 210px;
+    height: 210px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#7545d5,#ff7bac);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 65px;
+    font-weight: bold;
+    flex-shrink: 0;
+    box-shadow: 0 10px 30px #aaa;
+}
+
+.btn {
+    display: inline-block;
+    background: #7545d5;
+    color: white;
+    padding: 13px 23px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 22px;
+}
+
+.btn:hover {
+    background: #4d2b9b;
+}
+
+.heading {
+    text-align: center;
+    color: #7545d5;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.about, .education {
+    text-align: center;
+    line-height: 1.9;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 18px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #7545d5;
+    margin-bottom: 10px;
+}
+
+.project {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #ddd;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+    background: #eee9ff;
+    line-height: 2;
+}
+
+footer {
+    background: #211b46;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:700px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .profile {
+        width: 160px;
+        height: 160px;
+        font-size: 48px;
+    }
+
+    section {
+        padding: 50px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Karishma.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p class="tag">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Karishma Patidar</span></h1>
+        <h3>Computer Science Engineering Student</h3>
+        <p>
+            I am a B.Tech Computer Science student passionate
+            about programming, web development and technology.
+            I love learning new skills and creating useful projects.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="profile">KP</div>
+</section>
+
+<section id="about">
+    <h2 class="heading">About Me</h2>
+    <div class="about">
+        <p>
+            My name is Karishma Patidar. I am pursuing B.Tech
+            in Computer Science from Chameli Devi Institute
+            of Professional Studies.
+
+            I have an interest in programming, database
+            management and website development. I continuously
+            work on improving my technical and problem-solving skills.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="heading">My Education</h2>
+    <div class="card">
+        <h3>B.Tech - Computer Science</h3>
+        <p>Chameli Devi Institute of Professional Studies</p>
+        <p>Currently Pursuing</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="heading">My Technical Skills</h2>
+    <div class="card-container">
+        <div class="card"><h3>C</h3><p>Programming</p></div>
+        <div class="card"><h3>C++</h3><p>Programming</p></div>
+        <div class="card"><h3>HTML</h3><p>Web Development</p></div>
+        <div class="card"><h3>CSS</h3><p>Web Designing</p></div>
+        <div class="card"><h3>PHP</h3><p>Backend Development</p></div>
+        <div class="card"><h3>DBMS</h3><p>Database Management</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="heading">My Projects</h2>
+    <div class="card-container">
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>
+                A personal portfolio website developed using
+                HTML, CSS and JavaScript to showcase my skills
+                and educational background.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Academic Projects</h3>
+            <p>
+                Academic programming and database projects
+                developed during my B.Tech learning journey.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="heading">Contact Me</h2>
+    <p>Let's connect and learn together!</p>
+    <p>Email: YOUR_EMAIL@gmail.com</p>
+    <p>GitHub: github.com/karishma4567</p>
+
+    <a href="https://github.com/karishma4567"
+       target="_blank" class="btn">Visit My GitHub</a>
+</section>
+
+<footer>
+    <p>© 2026 Karishma Patidar | Personal Portfolio</p>
+    <p>Designed with HTML, CSS & JavaScript</p>
+</footer>
+
+</body>
+</html>
+
